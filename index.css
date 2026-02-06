@@ -1,0 +1,545 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.navutama {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.bagiannav {
+  justify-content: center;
+  display: flex;
+  gap: 400px;
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  box-shadow: 0 0 2px dimgray;
+  backdrop-filter: blur(20px);
+}
+
+.bagianicon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.iconnav {
+  height: auto;
+  width: 60px;
+}
+
+.create {
+  letter-spacing: 1px;
+  margin-bottom: 3px;
+  font-size: 30px;
+  color: white;
+}
+
+.porto {
+  color: #6C63FF;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+}
+
+.contoh,
+.buat,
+.hasil,
+.info {
+  position: relative;
+  display: inline-block;
+  font-weight: 500;
+  color: white;
+  font-size: 18px;
+  transition: all 0.5s ease;
+}
+
+.contoh::after,
+.buat::after,
+.hasil::after,
+.info::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1.5px;
+  top: 25px;
+  left: 0;
+  transition: all 0.5s ease;
+  background-color: #4D44DB;
+}
+
+.contoh:hover::after,
+.buat:hover::after,
+.hasil:hover::after,
+.info:hover::after {
+  width: 100%;
+}
+
+.contoh:hover,
+.buat:hover,
+.hasil:hover,
+.info:hover {
+  transform: scale(1.02);
+  color: #4D44DB;
+}
+
+#Contoh,
+#Info {
+  background-color: #121212;
+}
+
+#Info {
+  flex-direction: column;
+}
+
+#Buat,
+#Hasil {
+  background-color: #0A0A0A;
+}
+
+section {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: columm;
+  min-height: 100vh;
+  min-width: 100%;
+}
+
+
+.bagiancontoh {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 230px;
+  margin-top: 100px;
+  color: white;
+}
+
+.areatext {
+  transform: scale(1.1);
+}
+
+.areajudul {
+  letter-spacing: 3px;
+  font-size: 40px;
+  color: #6C63FF;
+  margin-bottom: 10px;
+}
+
+.areataqline {
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+.areadeks {
+  letter-spacing: 2px;
+  margin: 20px auto;
+  color: lightgray;
+  font-weight: 300;
+}
+
+.tombol {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  background-color: #6C63FF;
+  border-radius: 5px;
+  margin-top: 20px;
+  height: 40px;
+  width: 200px;
+  margin-top: 35px;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.tombol:hover {
+  box-shadow: 0 0 5px #4D44DB,
+    0 0 10px black;
+  transform: translateY(-5%);
+}
+
+.button {
+  letter-spacing: 1.05px;
+  text-align: center;
+  font-weight: 500;
+  color: white;
+  font-size: 15px;
+  margin-bottom: 2px;
+  padding: 15px;
+  width: 220px;
+  transition: all 0.5s ease;
+}
+
+.button:hover {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.fotocontoh {
+  border-radius: 20px;
+  height: auto;
+  width: 400px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.fotocontoh:hover {
+  transform: scale(1.03);
+}
+
+.areafoto {
+  overflow: hidden;
+  border-radius: 20px;
+  transition: all 0.5s ease;
+  transform: perspective(1000px) rotateY(-10deg);
+  box-shadow: 0 0 5px dimgrey;
+}
+
+.areafoto:hover {
+  box-shadow: 0 0 10px #6C63FF,
+    0 0 15px black;
+  transform: perspective(1000px) rotate(0deg);
+  transform: translateY(-2%);
+}
+
+.bagianporto {
+  margin-top: 100px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  background-color: #121212;
+  width: 70%;
+  height: 1000px;
+  border-radius: 20px;
+}
+
+.textcreateporto {
+  margin-top: 65px;
+  font-size: 45px;
+  letter-spacing: 2px;
+  position: relative;
+  display: inline-block;
+}
+
+.textcreateporto::after {
+  content: '';
+  position: absolute;
+  top: 65px;
+  left: 115px;
+  width: 50%;
+  height: 4px;
+  background-color: #6C63FF;
+}
+
+.deksporto {
+  margin-top: 50px;
+  color: lightgray;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.bagiankotak {
+  padding: 20px;
+  gap: 25px;
+  margin-top: 50px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.form {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.nama,
+.kelas,
+.jurusan,
+.cita {
+  margin: 10px auto;
+  font-weight: 500;
+}
+
+.bintang {
+  color: red;
+}
+
+input {
+  height: 50px;
+  width: 350px;
+  outline: none;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  transition: all 0.5s ease;
+  color: white;
+}
+
+input:hover {
+  transform: translateY(-5%);
+  box-shadow: 0 0 2px darkgray;
+}
+
+.isikotak1,
+.isikotak2 {
+  display: flex;
+  gap: 50px;
+}
+
+textarea {
+  margin-top: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: rgba(255, 255, 255, 0.1);
+  width: 750px;
+  height: 200px;
+  border-radius: 5px;
+  padding: 15px;
+  color: white;
+  outline: none;
+  transition: all 0.5s ease;
+}
+
+textarea:hover {
+  transform: translateY(-2%);
+  box-shadow: 0 0 2px darkgray;
+}
+
+.tombolsubmit {
+  padding-bottom: 100px;
+}
+
+button {
+  margin-top: 50px;
+  width: 220px;
+  height: 50px;
+  outline: none;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: #6C63FF;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.5s ease;
+  overflow: hidden;
+}
+
+button:hover {
+  box-shadow: 0 0 5px #6C63FF;
+  transform: translateY(-5%);
+}
+
+.textbuat {
+  padding: 24px;
+  transition: all 0.5s ease;
+}
+
+.textbuat:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.texthasil {
+  margin-bottom: 100px;
+  letter-spacing: 2px;
+  font-size: 45px;
+  position: relative;
+  display: inline-block;
+}
+
+.hasilcustom {
+  display: none;
+}
+
+.bagianhasil {
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+  padding-bottom: 150px;
+  padding-top: 100px;
+  color: white;
+}
+
+.texthasil::after {
+  content: '';
+  position: absolute;
+  top: 65px;
+  left: 97px;
+  background-color: #6C63FF;
+  width: 50%;
+  height: 4px;
+}
+
+.dekshasil {
+  margin-top: 30px;
+  color: lightgray;
+  letter-spacing: 1px;
+  font-size: 18px;
+}
+
+.isihasil {
+  overflow: hidden;
+  padding: 35px;
+  border-radius: 20px 50px;
+  min-height: 720px;
+  background-color: #6C63FF;
+}
+
+.user {
+  display: grid;
+  grid-template-columns: 200px 1fr auto;
+  align-items: center;
+  gap: 65px;
+}
+
+.fotome {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  transform: perspective(1000px) rotateY(10deg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.fotome:hover {
+  transform: perspective(1000px) rotateY(0deg);
+  transform: translateY(-3%);
+  box-shadow: 0 0 10px black;
+}
+
+.userfoto {
+  transition: all 0.5s ease;
+  height: auto;
+  width: 200px;
+  border-radius: 20px;
+}
+
+.userfoto:hover {
+  transform: scale(1.05);
+}
+
+.datauser {
+  transform: scale(1.2);
+  min-width: 300px;
+  min-height: 140px;
+  margin-top: 90px;
+}
+
+#input-nama {
+  min-height: 40px;
+  display: block;
+}
+
+#input-status {
+  min-height: 20px;
+  display: block;
+}
+
+#input-nama,
+#input-status,
+#input-jurusan,
+#input-cita,
+#input-deksdata {
+  line-height: 20px;
+}
+
+.lencana {
+  justify-content: center;
+  display: flex;
+  justify-self: end;
+  background-color: rgba(0, 0, 0, 0.3);
+  height: 45px;
+  width: 165px;
+  padding: 11px;
+  border-radius: 20px;
+  letter-spacing: 1px;
+}
+
+.datapribadi {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  background-color: #121212;
+  height: 350px;
+  border-radius: 20px 50px;
+  width: 100%;
+  transition: all 0.5s ease;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.datapribadi:hover {
+  box-shadow: 0 0 10px black;
+  transform: scale(1.01);
+}
+
+.isidatapribadi {
+  margin-bottom: 20px;
+  padding: 40px;
+}
+
+.textdata {
+  letter-spacing: 1px;
+  transition: all 0.5s ease;
+  color: #6C63FF;
+}
+
+.textdata:hover {
+  margin-left: 5px;
+}
+
+.textjuru,
+.textcita,
+.deksdata {
+  font-weight: 500;
+}
+
+.textjuru2,
+.textcita2,
+.deksdata2 {
+  color: lightgray;
+}
+
+.bagiantentang {
+  margin-right: 250px;
+  margin-bottom: 215px;
+}
+
+.underline {
+  color: dimgrey;
+}
+
+footer {
+  color: darkgray;
+  padding: 25px;
+  background-color: dimgrey;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
